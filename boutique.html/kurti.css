@@ -1,0 +1,7 @@
+fieldset{
+    background-color: rgba(22, 22, 21, 0.91);
+    color:#e2402b
+}
+.jasmine{
+    display: flex;gap: 100px;
+}

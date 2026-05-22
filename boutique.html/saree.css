@@ -1,0 +1,13 @@
+fieldset{
+    color: rgb(18, 33, 245);
+    background-color:black;
+}
+.saga{
+    display: flex;gap:80px;
+}
+.raja{
+    display: flex;gap:80px;
+}
+body{
+    background-image: url("bg2.jpg");
+}
